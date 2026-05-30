@@ -1,0 +1,8 @@
+ERROR:
+Database timeout
+
+ERROR:
+Connection pool exhausted
+
+WARNING:
+High latency detected

@@ -1,0 +1,19 @@
+# env
+.env
+.env.*
+
+# venvs
+venv-*/
+.venv/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/
+
+.claude/
