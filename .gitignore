@@ -1,0 +1,27 @@
+# env
+.env
+.env.*
+
+# venvs
+venv/
+venv-*/
+.venv/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# generated synth data (regen on demand)
+incident_commander/sample_data/
+research_team/sample_data/
+startup_cofounder/sample_data/
